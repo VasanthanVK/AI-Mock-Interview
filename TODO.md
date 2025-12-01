@@ -1,0 +1,1 @@
+- [x] Fix setResults() to setResults([]) in RecordAnswerSection.jsx to clear transcript after saving user answer
